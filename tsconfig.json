@@ -253,6 +253,9 @@
 			"path": "./packages/example-videos"
 		},
 		{
+			"path": "./packages/heal-your-mind"
+		},
+		{
 			"path": "./packages/jonnys-videos"
 		},
 		{
